@@ -13,6 +13,8 @@ This is the score bundle behind the current AnyTok 20k/40k comparison report. It
 
 The main panel contains 1,312 tokenizers. Every model-tokenizer pair uses the same 156 passages and scores the same 32-token continuation from each passage: 4,992 continuation tokens and 14,429 continuation bytes in total. The bundle also contains the fitted-token-score diagnostic and the 12 fast-matched Unigram tokenizers.
 
+The separate `pool-trajectories` directory contains the checkpoint-by-checkpoint evaluation of the original 1,000-tokenizer pool. It covers 172 checkpoints across Uniform, simple-regret RL, the hardness predictor, and raw-BPB RL. Start with `pool-trajectories/export/scores.csv.gz`; it is one tidy table with one row per checkpoint and tokenizer. See `pool-trajectories/README.md` for the exact coverage and plotting commands.
+
 ## Open the reports
 
 Download the dataset:
@@ -84,6 +86,15 @@ reports/
 │       └── fast-unigram-panel.json
 └── presentation-figures/
     └── index.html
+pool-trajectories/
+├── README.md
+├── export/
+│   ├── explorer.json
+│   └── scores.csv.gz
+└── source/
+    ├── base/
+    ├── raw-bpb/
+    └── regret-continuation/
 ```
 
 `dashboard.json` contains the common 1,312-tokenizer panel and the 20k endpoint scores. The four endpoint-extension files add the complete 40k and ZeTT comparisons. The other two JSON files contain the fitted-score and fast-matched-Unigram panels.
