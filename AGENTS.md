@@ -21,3 +21,10 @@ metadata should pass through the local caller.
 Preserve the agreed evaluation data, complete tokenizer coverage and scoring
 protocol. Do not substitute subsets, proxies or cheaper experimental designs
 to save time or compute. Material changes require the user's explicit approval.
+
+# Plotting style
+
+For new or revised research figures, dashboards and visual reports, read and
+follow the repository skill in `.agents/skills/anytok-plotting-style/SKILL.md`.
+It defines the shared Manrope typography, method names and colors, plot
+selection rules, labeling conventions and export requirements.
