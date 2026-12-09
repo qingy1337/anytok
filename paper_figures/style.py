@@ -218,7 +218,7 @@ def table(name, header, rows):
     import csv
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / f'{name}.csv').open('w', newline='') as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator='\n')
         writer.writerow(header)
         writer.writerows(rows)
 
@@ -262,7 +262,12 @@ def save(fig, name):
     for _ in range(5):
         fig.draw_without_rendering()
     if THEME == 'repo':                 # the repository's style also asks for an SVG
-        fig.savefig(OUT / f'{name}.svg')
+        svg = OUT / f'{name}.svg'
+        fig.savefig(svg)
+        # Matplotlib writes spaces before many SVG newlines.  They are harmless to
+        # renderers but make Git's whitespace checks noisy, so normalize the text
+        # without touching any coordinates or path data.
+        svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines()) + '\n')
     fig.savefig(OUT / f'{name}.pdf')
     fig.savefig(OUT / f'{name}.png', dpi=300)
     plt.close(fig)
