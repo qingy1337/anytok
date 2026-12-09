@@ -29,15 +29,20 @@ STEPS = [0, 10, 25, 50, 100, 200]
 # Chinese web only. X: legal only with regex. O: ordinary mixtures. R: early regex mixtures. H: scrambled.
 CLASS_OF = {'N': 'narrow', 'F': 'single', 'X': 'single', 'O': 'broad', 'R': 'broad', 'H': 'scrambled'}
 CLASSES = {
-    'narrow': dict(label='Web text in one language: Arabic, Hindi or Russian', color='#0072B2', marker='o', ls='-'),
-    'single': dict(label='Another single language or domain: Spanish, Chinese, medical, legal', color='#009E73',
+    'narrow': dict(label='Web text in one language: Arabic, Hindi or Russian', color='#2F8FD0', marker='o', ls='-'),
+    'single': dict(label='Another single language or domain: Spanish, Chinese, medical, legal', color='#237A57',
                    marker='^', ls='-'),
-    'broad': dict(label='Mixtures of several domains, all languages', color=S.NEUTRAL, marker='s', ls='-'),
-    'scrambled': dict(label='Scrambled vocabulary', color='#CC79A7', marker='D', ls=(0, (3, 1.3))),
+    'broad': dict(label='Mixtures of several domains, all languages', color='#9AA1A6', marker='s', ls='-'),
+    'scrambled': dict(label='Scrambled vocabulary', color='#8657BC', marker='D', ls=(0, (3, 1.3))),
 }
 
 
 def load():
+    if not SOURCE.exists():
+        raise FileNotFoundError(
+            f'{SOURCE} is the exact 52-run specialist-tuning analysis required for this figure; '
+            'do not replace it with a proxy or reconstructed values.'
+        )
     data = json.loads(SOURCE.read_text())
     seeds = {}
     for run in data['runs']:
@@ -114,9 +119,13 @@ def panel_scatter(ax, cells, checkpoint, letter, title, limits, note=None):
 
 
 def main():
-    S.apply()
+    S.apply_plain()
     cells, rho = load()
-    fig, axes = plt.subplots(1, 4, figsize=(S.FULL, 2.42), gridspec_kw=dict(width_ratios=[1.0, 1.0, 1.02, 1.02]))
+    # Four panels in one 6.75-inch row made every axis too narrow for its tick labels.
+    # A compact 2×2 grid remains a single full-width paper figure while giving each
+    # comparison a readable, nearly square plotting area.
+    fig, axes = plt.subplots(2, 2, figsize=(S.FULL, S.t(4.35, 4.55)))
+    axes = axes.ravel()
     panel_curves(axes[0], cells, 'uniform20k', 'a', 'Tuning at Uniform, 20k', ylabel=True)
     panel_curves(axes[1], cells, 'online20k', 'b', 'Tuning at AutoZeTT', ylabel=False)
     panel_scatter(axes[2], cells, 'uniform20k', 'c', 'Regret vs. gap, Uniform',

@@ -63,7 +63,8 @@ def main():
     S.apply_plain()
     kinds, reward = load()
     kinds_drawn = [(key, label, color) for (key, label), color in zip(KINDS, S.RAMP)]
-    fig, (left, right) = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.3, 2.55)))
+    fig, (left, right) = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.3, 2.45)),
+                                     gridspec_kw=dict(width_ratios=[1.06, 0.94]))
 
     edges = np.arange(0, 20001, 500)
     shares = [np.array([(kinds[a:b] == key).mean() for a, b in zip(edges[:-1], edges[1:])]) for key, *_ in KINDS]

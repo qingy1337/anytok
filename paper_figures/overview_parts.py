@@ -65,7 +65,10 @@ def manrope(weight):
     return FontProperties(fname=str(path))
 
 
-BOLD, REGULAR, MONO = manrope(700), manrope(500), FontProperties(family='Menlo')
+# Keep the diagrams self-contained and typographically consistent.  Menlo is not
+# available on many Linux machines and silently changed the token labels to a
+# platform-dependent fallback in the exported PDF.
+BOLD, REGULAR, MONO = manrope(700), manrope(500), manrope(500)
 
 
 def canvas(height):

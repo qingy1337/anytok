@@ -27,7 +27,8 @@ import numpy as np
 import style as S
 from style import plt
 
-LOG = S.ROOT / 'modal_results/archive/2026-11-scratch/7b43dee0-log-analysis/analysis/table.npz'
+RAW_EVENTS = S.ROOT / 'modal_results/archive/2026-11-scratch/7b43dee0-log-analysis/source/raw-bpb-rl-20k/events.jsonl'
+RAW_EVENTS_SHA256 = '3c5e607f2b4a4635ae327ced77b918602ae92939fdb039281a228354faa9f169'
 RAW_RANKING = S.ROOT / 'reports/rawbpb-pool-ranking-20000/tokenizer-ranking.csv'
 RAW_POLICY = S.ROOT / 'reports/rawbpb-pool-ranking-20000/policy.json'
 GAP_LOG = S.ROOT / 'reports/regret-rl-20k-continuation/data/updates.csv.gz'
@@ -51,9 +52,21 @@ def favourite_share(picks, window=WINDOW):
 
 
 def load():
-    log = np.load(LOG)
-    raw = log['tokenizer_pool_index']
-    assert len(raw) == 20000 and list(log['step']) == list(range(1, 20001))
+    # The public events file contains a restarted 1,000-step segment.  The run's
+    # final history is the last record for each step; this choice reproduces the
+    # committed final policy counts exactly.  Reading the source directly removes
+    # the old dependency on an unpublished local NPZ conversion.
+    import hashlib
+
+    blob = RAW_EVENTS.read_bytes()
+    assert hashlib.sha256(blob).hexdigest() == RAW_EVENTS_SHA256
+    by_step = {}
+    for line in blob.splitlines():
+        event = json.loads(line)
+        if event.get('stage') == 'train' and 1 <= int(event.get('step', 0)) <= 20000:
+            by_step[int(event['step'])] = int(event['tokenizer_pool_index'])
+    assert sorted(by_step) == list(range(1, 20001))
+    raw = np.array([by_step[step] for step in range(1, 20001)])
     assert (np.bincount(raw, minlength=1000) == np.array(json.loads(RAW_POLICY.read_text())['counts'])).all()
     with gzip.open(GAP_LOG, 'rt', newline='') as stream:
         rows = list(csv.DictReader(stream))
@@ -80,7 +93,8 @@ def load():
 def main():
     S.apply_plain()
     curves, ranking = load()
-    fig, (left, right) = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.3, 2.55)))
+    fig, (left, right) = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.3, 2.45)),
+                                     gridspec_kw=dict(width_ratios=[1.04, 0.96]))
 
     rng = np.random.default_rng(20261208)                      # what uniform picking gives: about 0.8%
     expected = np.mean([np.bincount(row, minlength=1000).max() for row in rng.integers(0, 1000, size=(2000, WINDOW))]) / WINDOW

@@ -87,10 +87,14 @@ def lines(ax, means, ticks):
 def main():
     S.apply_plain()
     means = load()
-    fig, axes = plt.subplots(1, 3, figsize=(S.FULL, S.t(2.25, 2.55)), sharey=True,
-                             gridspec_kw=dict(width_ratios=S.t([1.15, 0.9, 1.45], [1.15, 1.12, 1.28])))
+    # Allocate width by information density: four, three and eight x groups.  The
+    # earlier near-equal split made the vocabulary panel cramped and the splitting
+    # panel look oddly empty.
+    fig, axes = plt.subplots(1, 3, figsize=(S.FULL, S.t(2.25, 2.42)), sharey=True,
+                             gridspec_kw=dict(width_ratios=S.t([1.10, 0.82, 1.58], [1.08, 0.88, 1.54])))
     bars(axes[0], means['concentration'], S.t(['<25%', '25–50%', '50–90%', '≥90%'], ['0–25', '25–50', '50–90', '90–100']))
-    bars(axes[1], means['splitting'], ['Regex', 'No regex', 'Line ≤256'])
+    # Two-line labels keep the three categories distinct at two-column print size.
+    bars(axes[1], means['splitting'], ['Regex', 'No\nregex', 'Line\n≤256'])
     lines(axes[2], means['vocabulary'], S.t(['38k', '50k', '62k', '74k', '86k', '98k', '110k', '122k'],
                                             ['38', '50', '62', '74', '86', '98', '110', '122']))
     top = S.t(1.36, 1.39)

@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="486pt" height="180pt" viewBox="0 0 486 180" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T14:21:12.013444</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 180 
+L 486 180 
+L 486 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 78.53625 134.836 
+L 240.1204 134.836 
+L 240.1204 19.474 
+L 78.53625 19.474 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 78.53625 134.836 
+L 78.53625 19.474 
+" clip-path="url(#pe108b9e5e4)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m5fe3754551" d="M 0 0 
+L 0 2.5 
+" style="stroke: #68727a; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5fe3754551" x="78.53625" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="78.53625" y="147.864" transform="rotate(-0 78.53625 147.864)">1.00</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 116.113959 134.836 
+L 116.113959 19.474 
+" clip-path="url(#pe108b9e5e4)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m5fe3754551" x="116.113959" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="116.113959" y="147.864" transform="rotate(-0 116.113959 147.864)">1.05</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 153.691669 134.836 
+L 153.691669 19.474 
+" clip-path="url(#pe108b9e5e4)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m5fe3754551" x="153.691669" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="153.691669" y="147.864" transform="rotate(-0 153.691669 147.864)">1.10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 191.269378 134.836 
+L 191.269378 19.474 
+" clip-path="url(#pe108b9e5e4)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m5fe3754551" x="191.269378" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="191.269378" y="147.864" transform="rotate(-0 191.269378 147.864)">1.15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 228.847087 134.836 
+L 228.847087 19.474 
+" clip-path="url(#pe108b9e5e4)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m5fe3754551" x="228.847087" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="228.847087" y="147.864" transform="rotate(-0 228.847087 147.864)">1.20</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; fill: #30332f" transform="translate(104.074575 163.792)">Mean raw BPB · lower is better</text>
+     <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; fill: #30332f" transform="translate(82.8252 174.72)">12 new Unigram tokenizers · clipped scale</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11"/>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="76.53625" y="37.049" transform="rotate(-0 76.53625 37.049)">ZeTT sampler</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12"/>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="76.53625" y="59.234" transform="rotate(-0 76.53625 59.234)">Uniform</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13"/>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="76.53625" y="81.419" transform="rotate(-0 76.53625 81.419)">Pool-RL</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14"/>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="76.53625" y="103.604" transform="rotate(-0 76.53625 103.604)">Raw-BPB RL</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15"/>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="76.53625" y="125.789" transform="rotate(-0 76.53625 125.789)">Hardness predictor</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 78.53625 39.21865 
+L 208.360343 39.21865 
+L 208.360343 26.35135 
+L 78.53625 26.35135 
+z
+" clip-path="url(#pe108b9e5e4)" style="fill: #a6aaac"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 78.53625 61.40365 
+L 157.206233 61.40365 
+L 157.206233 48.53635 
+L 78.53625 48.53635 
+z
+" clip-path="url(#pe108b9e5e4)" style="fill: #8ea4b0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 78.53625 83.58865 
+L 162.327625 83.58865 
+L 162.327625 70.72135 
+L 78.53625 70.72135 
+z
+" clip-path="url(#pe108b9e5e4)" style="fill: #b6927d"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 78.53625 105.77365 
+L 157.594042 105.77365 
+L 157.594042 92.90635 
+L 78.53625 92.90635 
+z
+" clip-path="url(#pe108b9e5e4)" style="fill: #c34f61"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 78.53625 127.95865 
+L 155.483558 127.95865 
+L 155.483558 115.09135 
+L 78.53625 115.09135 
+z
+" clip-path="url(#pe108b9e5e4)" style="fill: #8657bc"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 78.53625 134.836 
+L 78.53625 19.474 
+" style="fill: none; stroke: #bfc3bd; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 78.53625 134.836 
+L 240.1204 134.836 
+" style="fill: none; stroke: #bfc3bd; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="210.615005" y="35.849" transform="rotate(-0 210.615005 35.849)">1.1727</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="159.460895" y="58.034" transform="rotate(-0 159.460895 58.034)">1.1047</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="164.582287" y="80.219" transform="rotate(-0 164.582287 80.219)">1.1115</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="159.848704" y="102.404" transform="rotate(-0 159.848704 102.404)">1.1052</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="157.73822" y="124.589" transform="rotate(-0 157.73822 124.589)">1.1024</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="78.53625" y="12.474" transform="rotate(-0 78.53625 12.474)">(a)  20k training steps</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 331.0854 134.836 
+L 480.24 134.836 
+L 480.24 19.474 
+L 331.0854 19.474 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_16">
+      <path d="M 331.0854 134.836 
+L 331.0854 19.474 
+" clip-path="url(#pc332690f41)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m5fe3754551" x="331.0854" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="331.0854" y="147.864" transform="rotate(-0 331.0854 147.864)">1.00</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_18">
+      <path d="M 365.772516 134.836 
+L 365.772516 19.474 
+" clip-path="url(#pc332690f41)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m5fe3754551" x="365.772516" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="365.772516" y="147.864" transform="rotate(-0 365.772516 147.864)">1.05</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_20">
+      <path d="M 400.459633 134.836 
+L 400.459633 19.474 
+" clip-path="url(#pc332690f41)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m5fe3754551" x="400.459633" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="400.459633" y="147.864" transform="rotate(-0 400.459633 147.864)">1.10</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_22">
+      <path d="M 435.146749 134.836 
+L 435.146749 19.474 
+" clip-path="url(#pc332690f41)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m5fe3754551" x="435.146749" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="435.146749" y="147.864" transform="rotate(-0 435.146749 147.864)">1.15</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_24">
+      <path d="M 469.833865 134.836 
+L 469.833865 19.474 
+" clip-path="url(#pc332690f41)" style="fill: none; stroke: #eff0ed; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m5fe3754551" x="469.833865" y="134.836" style="fill: #68727a; stroke: #68727a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: middle; fill: #68727a" x="469.833865" y="147.864" transform="rotate(-0 469.833865 147.864)">1.20</text>
+     </g>
+    </g>
+    <g id="text_23">
+     <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; fill: #30332f" transform="translate(350.40895 163.792)">Mean raw BPB · lower is better</text>
+     <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; fill: #30332f" transform="translate(329.159575 174.72)">12 new Unigram tokenizers · clipped scale</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_26"/>
+     <g id="text_24">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="329.0854" y="40.218286" transform="rotate(-0 329.0854 40.218286)">ZeTT sampler</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_27"/>
+     <g id="text_25">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="329.0854" y="67.685429" transform="rotate(-0 329.0854 67.685429)">Uniform</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_28"/>
+     <g id="text_26">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="329.0854" y="95.152571" transform="rotate(-0 329.0854 95.152571)">Pool-RL</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_29"/>
+     <g id="text_27">
+      <text style="font-size: 8px; font-family: 'Manrope'; text-anchor: end; fill: #68727a" x="329.0854" y="122.619714" transform="rotate(-0 329.0854 122.619714)">Online-RL</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_11">
+    <path d="M 331.0854 43.919757 
+L 434.954457 43.919757 
+L 434.954457 27.988814 
+L 331.0854 27.988814 
+z
+" clip-path="url(#pc332690f41)" style="fill: #a6aaac"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 331.0854 71.3869 
+L 387.847538 71.3869 
+L 387.847538 55.455957 
+L 331.0854 55.455957 
+z
+" clip-path="url(#pc332690f41)" style="fill: #8ea4b0"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 331.0854 98.854043 
+L 396.169075 98.854043 
+L 396.169075 82.9231 
+L 331.0854 82.9231 
+z
+" clip-path="url(#pc332690f41)" style="fill: #b6927d"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 331.0854 126.321186 
+L 373.033807 126.321186 
+L 373.033807 110.390243 
+L 331.0854 110.390243 
+z
+" clip-path="url(#pc332690f41)" style="fill: #237a57"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 331.0854 134.836 
+L 331.0854 19.474 
+" style="fill: none; stroke: #bfc3bd; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 331.0854 134.836 
+L 480.24 134.836 
+" style="fill: none; stroke: #bfc3bd; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="437.035684" y="39.018286" transform="rotate(-0 437.035684 39.018286)">1.1497</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="389.928765" y="66.485429" transform="rotate(-0 389.928765 66.485429)">1.0818</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="398.250302" y="93.952571" transform="rotate(-0 398.250302 93.952571)">1.0938</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 500; font-size: 8px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="375.115034" y="121.419714" transform="rotate(-0 375.115034 121.419714)">1.0605</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'Manrope'; text-anchor: start; fill: #30332f" x="331.0854" y="12.474" transform="rotate(-0 331.0854 12.474)">(b)  40k training steps</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe108b9e5e4">
+   <rect x="78.53625" y="19.474" width="161.58415" height="115.362"/>
+  </clipPath>
+  <clipPath id="pc332690f41">
+   <rect x="331.0854" y="19.474" width="149.1546" height="115.362"/>
+  </clipPath>
+ </defs>
+</svg>

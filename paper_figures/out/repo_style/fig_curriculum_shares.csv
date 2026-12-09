@@ -1,0 +1,121 @@
+block_first_step,block_last_step,kind,share_of_proposals
+1,500,Several domains,0.9680
+501,1000,Several domains,0.9400
+1001,1500,Several domains,0.8880
+1501,2000,Several domains,0.8140
+2001,2500,Several domains,0.7040
+2501,3000,Several domains,0.6280
+3001,3500,Several domains,0.4920
+3501,4000,Several domains,0.4760
+4001,4500,Several domains,0.4580
+4501,5000,Several domains,0.4040
+5001,5500,Several domains,0.3760
+5501,6000,Several domains,0.2860
+6001,6500,Several domains,0.3140
+6501,7000,Several domains,0.2700
+7001,7500,Several domains,0.2180
+7501,8000,Several domains,0.2400
+8001,8500,Several domains,0.1900
+8501,9000,Several domains,0.1600
+9001,9500,Several domains,0.1640
+9501,10000,Several domains,0.1260
+10001,10500,Several domains,0.0860
+10501,11000,Several domains,0.0880
+11001,11500,Several domains,0.0720
+11501,12000,Several domains,0.0500
+12001,12500,Several domains,0.0540
+12501,13000,Several domains,0.0380
+13001,13500,Several domains,0.0340
+13501,14000,Several domains,0.0300
+14001,14500,Several domains,0.0220
+14501,15000,Several domains,0.0240
+15001,15500,Several domains,0.0160
+15501,16000,Several domains,0.0200
+16001,16500,Several domains,0.0160
+16501,17000,Several domains,0.0080
+17001,17500,Several domains,0.0140
+17501,18000,Several domains,0.0080
+18001,18500,Several domains,0.0020
+18501,19000,Several domains,0.0140
+19001,19500,Several domains,0.0020
+19501,20000,Several domains,0.0020
+1,500,One domain,0.0320
+501,1000,One domain,0.0580
+1001,1500,One domain,0.1120
+1501,2000,One domain,0.1860
+2001,2500,One domain,0.2920
+2501,3000,One domain,0.3700
+3001,3500,One domain,0.5020
+3501,4000,One domain,0.5180
+4001,4500,One domain,0.5380
+4501,5000,One domain,0.5940
+5001,5500,One domain,0.6020
+5501,6000,One domain,0.7000
+6001,6500,One domain,0.6680
+6501,7000,One domain,0.6980
+7001,7500,One domain,0.7580
+7501,8000,One domain,0.7180
+8001,8500,One domain,0.7540
+8501,9000,One domain,0.7760
+9001,9500,One domain,0.7360
+9501,10000,One domain,0.7060
+10001,10500,One domain,0.6800
+10501,11000,One domain,0.5940
+11001,11500,One domain,0.5580
+11501,12000,One domain,0.5220
+12001,12500,One domain,0.4280
+12501,13000,One domain,0.4060
+13001,13500,One domain,0.2940
+13501,14000,One domain,0.2780
+14001,14500,One domain,0.2440
+14501,15000,One domain,0.2500
+15001,15500,One domain,0.1880
+15501,16000,One domain,0.1700
+16001,16500,One domain,0.1620
+16501,17000,One domain,0.1480
+17001,17500,One domain,0.1460
+17501,18000,One domain,0.1340
+18001,18500,One domain,0.1060
+18501,19000,One domain,0.0700
+19001,19500,One domain,0.1020
+19501,20000,One domain,0.0820
+1,500,Web text in one language,0.0000
+501,1000,Web text in one language,0.0020
+1001,1500,Web text in one language,0.0000
+1501,2000,Web text in one language,0.0000
+2001,2500,Web text in one language,0.0040
+2501,3000,Web text in one language,0.0020
+3001,3500,Web text in one language,0.0060
+3501,4000,Web text in one language,0.0060
+4001,4500,Web text in one language,0.0040
+4501,5000,Web text in one language,0.0020
+5001,5500,Web text in one language,0.0220
+5501,6000,Web text in one language,0.0140
+6001,6500,Web text in one language,0.0180
+6501,7000,Web text in one language,0.0320
+7001,7500,Web text in one language,0.0240
+7501,8000,Web text in one language,0.0420
+8001,8500,Web text in one language,0.0560
+8501,9000,Web text in one language,0.0640
+9001,9500,Web text in one language,0.1000
+9501,10000,Web text in one language,0.1680
+10001,10500,Web text in one language,0.2340
+10501,11000,Web text in one language,0.3180
+11001,11500,Web text in one language,0.3700
+11501,12000,Web text in one language,0.4280
+12001,12500,Web text in one language,0.5180
+12501,13000,Web text in one language,0.5560
+13001,13500,Web text in one language,0.6720
+13501,14000,Web text in one language,0.6920
+14001,14500,Web text in one language,0.7340
+14501,15000,Web text in one language,0.7260
+15001,15500,Web text in one language,0.7960
+15501,16000,Web text in one language,0.8100
+16001,16500,Web text in one language,0.8220
+16501,17000,Web text in one language,0.8440
+17001,17500,Web text in one language,0.8400
+17501,18000,Web text in one language,0.8580
+18001,18500,Web text in one language,0.8920
+18501,19000,Web text in one language,0.9160
+19001,19500,Web text in one language,0.8960
+19501,20000,Web text in one language,0.9160

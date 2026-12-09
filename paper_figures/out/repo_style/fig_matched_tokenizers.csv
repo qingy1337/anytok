@@ -1,0 +1,10 @@
+updates,method,mean_raw_bpb
+20k training steps,ZeTT sampler,1.1727
+20k training steps,Uniform,1.1047
+20k training steps,Pool-RL,1.1115
+20k training steps,Raw-BPB RL,1.1052
+20k training steps,Hardness predictor,1.1024
+40k training steps,ZeTT sampler,1.1497
+40k training steps,Uniform,1.0818
+40k training steps,Pool-RL,1.0938
+40k training steps,Online-RL,1.0605

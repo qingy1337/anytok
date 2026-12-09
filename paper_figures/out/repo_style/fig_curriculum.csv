@@ -1,0 +1,70 @@
+block_centre_step,proposals,mean_reward_bpb
+500,Several domains,0.04480
+1500,Several domains,0.04444
+2500,Several domains,0.04341
+3500,Several domains,0.04320
+4500,Several domains,0.04163
+5500,Several domains,0.04222
+6500,Several domains,0.04065
+7500,Several domains,0.04006
+8500,Several domains,0.04046
+9500,Several domains,0.04014
+10500,Several domains,0.04037
+11500,Several domains,0.03995
+12500,Several domains,0.04203
+13500,Several domains,0.04537
+14500,Several domains,0.04244
+500,One domain,0.05602
+1500,One domain,0.05149
+2500,One domain,0.04985
+3500,One domain,0.04628
+4500,One domain,0.04398
+5500,One domain,0.04411
+6500,One domain,0.04281
+7500,One domain,0.04344
+8500,One domain,0.04260
+9500,One domain,0.04367
+10500,One domain,0.04456
+11500,One domain,0.04556
+12500,One domain,0.04883
+13500,One domain,0.04879
+14500,One domain,0.04904
+15500,One domain,0.05248
+16500,One domain,0.05554
+17500,One domain,0.05573
+18500,One domain,0.05588
+19500,One domain,0.05442
+6500,Web text in one language,0.06613
+7500,Web text in one language,0.06905
+8500,Web text in one language,0.06381
+9500,Web text in one language,0.06235
+10500,Web text in one language,0.06592
+11500,Web text in one language,0.06194
+12500,Web text in one language,0.06348
+13500,Web text in one language,0.06536
+14500,Web text in one language,0.06501
+15500,Web text in one language,0.06781
+16500,Web text in one language,0.06841
+17500,Web text in one language,0.06860
+18500,Web text in one language,0.06917
+19500,Web text in one language,0.06848
+500,All proposals,0.04538
+1500,All proposals,0.04549
+2500,All proposals,0.04564
+3500,All proposals,0.04489
+4500,All proposals,0.04301
+5500,All proposals,0.04400
+6500,All proposals,0.04276
+7500,All proposals,0.04351
+8500,All proposals,0.04350
+9500,All proposals,0.04566
+10500,All proposals,0.05009
+11500,All proposals,0.05175
+12500,All proposals,0.05638
+13500,All proposals,0.05998
+14500,All proposals,0.06055
+15500,All proposals,0.06463
+16500,All proposals,0.06607
+17500,All proposals,0.06655
+18500,All proposals,0.06773
+19500,All proposals,0.06714

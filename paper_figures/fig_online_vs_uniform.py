@@ -48,7 +48,10 @@ def main():
     S.apply_plain()
     d, rows = load()
     orange = S.METHODS['online']['color']
-    fig, (left, right) = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.4, 2.6)), gridspec_kw=dict(width_ratios=S.t([1.0, 1.2], [1.0, 1.3])))
+    # The square scatter needs a little more width than before; the bar panel still
+    # receives extra room for its long group labels and signed values.
+    fig, (left, right) = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.4, 2.55)),
+                                     gridspec_kw=dict(width_ratios=S.t([1.0, 1.2], [1.08, 1.22])))
 
     x, y = d['bpb']['uniform40'], d['bpb']['online']
     pool = d['group'] == 'original-pool'

@@ -48,7 +48,11 @@ def main():
     names = dict(S.NAME)
     if S.THEME == 'paper':
         names['gap'] = 'Candidate-minus-\ncanonical RL'              # two lines: the figure is one column wide
-    fig, axes = plt.subplots(2, 1, figsize=(S.COL, S.t(2.75, 3.1)), sharex=True, gridspec_kw=dict(height_ratios=[5, 4]))
+    # The original one-column stack was unusually tall and left very little room for
+    # method names.  These are two parallel endpoint comparisons, so place them side
+    # by side at full text width.  Each panel is now close to square at print size.
+    fig, axes = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.35, 2.5)), sharex=True,
+                             gridspec_kw=dict(width_ratios=[1.04, 0.96]))
     written = []
     for ax, letter, (title, rows) in zip(axes, 'ab', S.t(BLOCKS, REPO_BLOCKS)):
         places = np.arange(len(rows))[::-1]
@@ -61,10 +65,13 @@ def main():
         ax.tick_params(axis='y', length=0)
         ax.set_ylim(-0.6, len(rows) - 0.4)
         S.heading(ax, letter, title, size=S.t(None, 9))
-    axes[1].set_xlim(BASE, 1.215)
-    axes[1].set_xticks([1.0, 1.05, 1.10, 1.15, 1.20])
-    axes[1].set_xlabel(S.t('Mean BPB on 12 new tokenizers (lower is better)',
-                           'Mean raw BPB · lower is better\n12 new Unigram tokenizers · clipped scale'), fontsize=S.t(8.5, 8))
+    for ax in axes:
+        ax.set_xlim(BASE, 1.215)
+        ax.set_xticks([1.0, 1.05, 1.10, 1.15, 1.20])
+        ax.xaxis.grid(True)
+        ax.set_xlabel(S.t('Mean BPB on 12 new tokenizers (lower is better)',
+                          'Mean raw BPB · lower is better\n12 new Unigram tokenizers · clipped scale'),
+                      fontsize=S.t(8.5, 8))
     S.table('fig_matched_tokenizers', ['updates', 'method', 'mean_raw_bpb'], written)
     print(S.save(fig, 'fig_matched_tokenizers'))
 

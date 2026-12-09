@@ -52,7 +52,8 @@ def load():
 def main():
     S.apply_plain()
     mean, difference = load()
-    fig, (left, right) = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.3, 2.55)))
+    fig, (left, right) = plt.subplots(1, 2, figsize=(S.FULL, S.t(2.3, 2.45)),
+                                     gridspec_kw=dict(width_ratios=[1.03, 0.97]))
     handles = []
     for run, style_key in RUNS[1:] + RUNS[:1]:                       # Uniform drawn last, on top
         look = S.METHODS[style_key]

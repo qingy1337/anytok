@@ -1,0 +1,172 @@
+step,method,mean_transferred_minus_canonical_bpb
+500,Uniform,0.28006
+1000,Uniform,0.22835
+1500,Uniform,0.19546
+2000,Uniform,0.17847
+2500,Uniform,0.17223
+3000,Uniform,0.15429
+3500,Uniform,0.15142
+4000,Uniform,0.14398
+4500,Uniform,0.13664
+5000,Uniform,0.10282
+5500,Uniform,0.12918
+6000,Uniform,0.12392
+6500,Uniform,0.12827
+7000,Uniform,0.12264
+7500,Uniform,0.11151
+8000,Uniform,0.11556
+8500,Uniform,0.11120
+9000,Uniform,0.11170
+9500,Uniform,0.10844
+10000,Uniform,0.10538
+10500,Uniform,0.10295
+11000,Uniform,0.09706
+11500,Uniform,0.09468
+12000,Uniform,0.09366
+12500,Uniform,0.09281
+13000,Uniform,0.08768
+13500,Uniform,0.08759
+14000,Uniform,0.08700
+14500,Uniform,0.08438
+15000,Uniform,0.08272
+15500,Uniform,0.08451
+16000,Uniform,0.08196
+16500,Uniform,0.08088
+17000,Uniform,0.08330
+17500,Uniform,0.07559
+18000,Uniform,0.07501
+18500,Uniform,0.07634
+19000,Uniform,0.07324
+19500,Uniform,0.07709
+20000,Uniform,0.07042
+500,Raw-BPB RL,0.28727
+1000,Raw-BPB RL,0.22753
+1500,Raw-BPB RL,0.19852
+2000,Raw-BPB RL,0.17887
+2500,Raw-BPB RL,0.17330
+3000,Raw-BPB RL,0.15920
+3500,Raw-BPB RL,0.15193
+4000,Raw-BPB RL,0.14906
+4500,Raw-BPB RL,0.14346
+5000,Raw-BPB RL,0.13379
+5500,Raw-BPB RL,0.13362
+6000,Raw-BPB RL,0.12777
+6500,Raw-BPB RL,0.12603
+7000,Raw-BPB RL,0.12133
+7500,Raw-BPB RL,0.11930
+8000,Raw-BPB RL,0.12212
+8500,Raw-BPB RL,0.11348
+9000,Raw-BPB RL,0.11641
+9500,Raw-BPB RL,0.10836
+10000,Raw-BPB RL,0.10611
+10500,Raw-BPB RL,0.10315
+11000,Raw-BPB RL,0.09828
+11500,Raw-BPB RL,0.09546
+12000,Raw-BPB RL,0.09198
+12500,Raw-BPB RL,0.09242
+13000,Raw-BPB RL,0.09280
+13500,Raw-BPB RL,0.09134
+14000,Raw-BPB RL,0.09114
+14500,Raw-BPB RL,0.08736
+15000,Raw-BPB RL,0.08946
+15500,Raw-BPB RL,0.09221
+16000,Raw-BPB RL,0.08614
+16409,Raw-BPB RL,0.07824
+16500,Raw-BPB RL,0.07764
+17000,Raw-BPB RL,0.07983
+17500,Raw-BPB RL,0.08007
+18000,Raw-BPB RL,0.07599
+18500,Raw-BPB RL,0.07519
+19000,Raw-BPB RL,0.07618
+19500,Raw-BPB RL,0.07479
+20000,Raw-BPB RL,0.06974
+500,Pool-RL,0.28810
+1000,Pool-RL,0.22281
+1500,Pool-RL,0.19849
+2000,Pool-RL,0.17990
+2500,Pool-RL,0.17274
+2912,Pool-RL,0.16493
+3000,Pool-RL,0.16679
+3500,Pool-RL,0.15133
+4000,Pool-RL,0.14627
+4500,Pool-RL,0.14286
+5000,Pool-RL,0.11155
+5288,Pool-RL,0.13276
+5500,Pool-RL,0.13052
+6000,Pool-RL,0.13736
+6500,Pool-RL,0.13399
+7000,Pool-RL,0.12159
+7500,Pool-RL,0.13412
+8000,Pool-RL,0.12751
+9000,Pool-RL,0.10816
+9500,Pool-RL,0.11274
+10000,Pool-RL,0.10506
+10500,Pool-RL,0.10618
+11000,Pool-RL,0.10303
+11500,Pool-RL,0.10691
+12000,Pool-RL,0.09659
+12500,Pool-RL,0.09452
+13000,Pool-RL,0.09093
+13500,Pool-RL,0.09191
+14000,Pool-RL,0.09060
+14500,Pool-RL,0.09212
+15000,Pool-RL,0.09278
+15500,Pool-RL,0.10230
+16000,Pool-RL,0.08428
+16500,Pool-RL,0.08100
+17000,Pool-RL,0.08603
+17500,Pool-RL,0.08403
+18000,Pool-RL,0.07988
+18500,Pool-RL,0.07957
+19000,Pool-RL,0.07690
+19500,Pool-RL,0.07622
+20000,Pool-RL,0.07400
+500,Hardness predictor,0.28727
+1000,Hardness predictor,0.22563
+1500,Hardness predictor,0.19920
+2000,Hardness predictor,0.17713
+2500,Hardness predictor,0.17053
+3000,Hardness predictor,0.15790
+3500,Hardness predictor,0.14820
+4000,Hardness predictor,0.14232
+4500,Hardness predictor,0.14029
+5000,Hardness predictor,0.10126
+5500,Hardness predictor,0.12611
+6000,Hardness predictor,0.11930
+6500,Hardness predictor,0.12003
+7000,Hardness predictor,0.11835
+7500,Hardness predictor,0.11204
+8000,Hardness predictor,0.10841
+8500,Hardness predictor,0.10628
+9000,Hardness predictor,0.10842
+9500,Hardness predictor,0.10426
+10000,Hardness predictor,0.09990
+10500,Hardness predictor,0.09885
+11000,Hardness predictor,0.09564
+11500,Hardness predictor,0.09369
+12000,Hardness predictor,0.09893
+12500,Hardness predictor,0.09020
+13000,Hardness predictor,0.08719
+13122,Hardness predictor,0.08488
+13500,Hardness predictor,0.08902
+14000,Hardness predictor,0.08605
+14246,Hardness predictor,0.08584
+14500,Hardness predictor,0.08204
+15000,Hardness predictor,0.08185
+15375,Hardness predictor,0.07903
+15500,Hardness predictor,0.08039
+16000,Hardness predictor,0.07750
+16430,Hardness predictor,0.07627
+16500,Hardness predictor,0.07615
+17000,Hardness predictor,0.07720
+17230,Hardness predictor,0.07519
+17500,Hardness predictor,0.07704
+18000,Hardness predictor,0.07607
+18007,Hardness predictor,0.07617
+18500,Hardness predictor,0.07580
+18754,Hardness predictor,0.07320
+19000,Hardness predictor,0.07398
+19379,Hardness predictor,0.07092
+19500,Hardness predictor,0.07348
+19988,Hardness predictor,0.07022
+20000,Hardness predictor,0.07024
