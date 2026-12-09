@@ -206,7 +206,11 @@ def apply_plain():
 def heading(ax, letter, text, size=None):
     """A plain panel title: (a) Text."""
     if THEME == 'repo':
-        ax.set_title(f'({letter})  {text}', loc='left', pad=7, fontsize=size)
+        # Manrope turns the literal character sequence ``(c)`` into the copyright
+        # ligature.  Use mathtext only for that tag; the other tags remain ordinary
+        # Manrope text and keep their established metrics.
+        tag = rf'$\mathbf{{({letter})}}$' if letter == 'c' else f'({letter})'
+        ax.set_title(f'{tag}  {text}', loc='left', pad=7, fontsize=size)
     else:
         ax.set_title(f'({letter}) {text}', loc='left', fontsize=8.5, pad=5)
 

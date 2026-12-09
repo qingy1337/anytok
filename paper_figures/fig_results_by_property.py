@@ -87,25 +87,22 @@ def lines(ax, means, ticks):
 def main():
     S.apply_plain()
     means = load()
-    # Allocate width by information density: four, three and eight x groups.  The
-    # earlier near-equal split made the vocabulary panel cramped and the splitting
-    # panel look oddly empty.
+    # The middle panel needs enough room for its three category names to remain on
+    # one line.  The vocabulary trend is visually lighter, so it can be narrower.
     fig, axes = plt.subplots(1, 3, figsize=(S.FULL, S.t(2.25, 2.42)), sharey=True,
-                             gridspec_kw=dict(width_ratios=S.t([1.10, 0.82, 1.58], [1.08, 0.88, 1.54])))
+                             gridspec_kw=dict(width_ratios=S.t([1.08, 1.12, 1.30], [1.08, 1.12, 1.30])))
     bars(axes[0], means['concentration'], S.t(['<25%', '25–50%', '50–90%', '≥90%'], ['0–25', '25–50', '50–90', '90–100']))
-    # Two-line labels keep the three categories distinct at two-column print size.
-    bars(axes[1], means['splitting'], ['Regex', 'No\nregex', 'Line\n≤256'])
-    lines(axes[2], means['vocabulary'], S.t(['38k', '50k', '62k', '74k', '86k', '98k', '110k', '122k'],
-                                            ['38', '50', '62', '74', '86', '98', '110', '122']))
+    bars(axes[1], means['splitting'], ['Regex', 'No regex', 'Line ≤256'])
+    lines(axes[2], means['vocabulary'], ['38k', '50k', '62k', '74k', '86k', '98k', '110k', '122k'])
     top = S.t(1.36, 1.39)
     assert max(values.max() for group in means.values() for values in group.values()) < top
     axes[0].set_ylim(BASE, top)
     axes[0].set_yticks([1.0, 1.1, 1.2, 1.3])
-    axes[0].set_ylabel(S.t('BPB (lower is better)', 'Mean raw BPB · lower is better\n40k steps · clipped scale'))
+    axes[0].set_ylabel(S.t('BPB', 'Mean raw BPB'))
     axes[0].set_xlabel(S.t('Largest share of one text source', 'Largest share of one text source (%)'))
     if S.THEME == 'paper':                # the repo look: the panel titles already say these two
         axes[1].set_xlabel('Splitting rule')
-    axes[2].set_xlabel(S.t('Vocabulary size', 'Vocabulary size (thousands)'))
+    axes[2].set_xlabel('Vocabulary size')
     for ax in axes:
         ax.yaxis.grid(True)
         if S.THEME == 'repo':
@@ -114,7 +111,7 @@ def main():
         for ax in axes[1:]:
             ax.tick_params(axis='y', length=0)
     S.heading(axes[0], 'a', 'Source concentration')
-    S.heading(axes[1], 'b', 'Splitting rule')
+    S.heading(axes[1], 'b', S.t('Splitting rule', 'Pretokenization'))
     S.heading(axes[2], 'c', 'Vocabulary size')
     S.legend_above(fig, [Patch(facecolor=S.fill(style_key), label=S.NAME[style_key]) for _, style_key in METHODS])
     S.table('fig_results_by_property', ['panel', 'group', 'method', 'mean_raw_bpb'],
