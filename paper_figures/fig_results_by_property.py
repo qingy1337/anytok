@@ -100,8 +100,7 @@ def main():
     axes[0].set_yticks([1.0, 1.1, 1.2, 1.3])
     axes[0].set_ylabel(S.t('BPB', 'Mean raw BPB'))
     axes[0].set_xlabel(S.t('Largest share of one text source', 'Largest share of one text source (%)'))
-    if S.THEME == 'paper':                # the repo look: the panel titles already say these two
-        axes[1].set_xlabel('Splitting rule')
+    axes[1].set_xlabel('Splitting rule')
     axes[2].set_xlabel('Vocabulary size')
     for ax in axes:
         ax.yaxis.grid(True)
@@ -111,7 +110,7 @@ def main():
         for ax in axes[1:]:
             ax.tick_params(axis='y', length=0)
     S.heading(axes[0], 'a', 'Source concentration')
-    S.heading(axes[1], 'b', S.t('Splitting rule', 'Pretokenization'))
+    S.heading(axes[1], 'b', 'Pretokenization')
     S.heading(axes[2], 'c', 'Vocabulary size')
     S.legend_above(fig, [Patch(facecolor=S.fill(style_key), label=S.NAME[style_key]) for _, style_key in METHODS])
     S.table('fig_results_by_property', ['panel', 'group', 'method', 'mean_raw_bpb'],
