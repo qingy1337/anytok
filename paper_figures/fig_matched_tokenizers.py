@@ -23,7 +23,7 @@ BLOCKS = [
                      ('zett20', 'zett')]),
     ('40k updates', [('uniform40', 'uniform'), ('regret40', 'gap'), ('zett40', 'zett'), ('online', 'online')]),
 ]
-# the repository's look: its fixed method order (ZeTT sampler, Uniform, Pool-RL, ..., Online-RL last)
+# the repository's look: its fixed method order (ZeTT sampler, Uniform, Regret RL, ..., Online-RL last)
 REPO_BLOCKS = [
     ('20k training steps', [('zett20', 'zett'), ('uniform20', 'uniform'), ('regret20', 'gap'), ('raw_bpb', 'raw_bpb'),
                             ('predictor', 'predictor')]),
@@ -45,9 +45,6 @@ def load():
 def main():
     S.apply_plain()
     mean = load()
-    names = dict(S.NAME)
-    if S.THEME == 'paper':
-        names['gap'] = 'Candidate-minus-\ncanonical RL'              # two lines: the figure is one column wide
     # The original one-column stack was unusually tall and left very little room for
     # method names.  These are two parallel endpoint comparisons, so place them side
     # by side at full text width.  Each panel is now close to square at print size.
@@ -61,7 +58,7 @@ def main():
         for place, value in zip(places, values):
             ax.text(value + 0.003, place, f'{value:.4f}', ha='left', va='center', fontsize=S.t(7.5, 8), fontweight=S.t('normal', 'medium'))
         written += [(title, S.NAME[style_key], f'{value:.4f}') for (_, style_key), value in zip(rows, values)]
-        ax.set_yticks(places, [names[style_key] for _, style_key in rows])
+        ax.set_yticks(places, [S.NAME[style_key] for _, style_key in rows])
         ax.tick_params(axis='y', length=0)
         ax.set_ylim(-0.6, len(rows) - 0.4)
         S.heading(ax, letter, title, size=S.t(None, 9))

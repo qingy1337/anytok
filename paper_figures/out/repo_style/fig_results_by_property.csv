@@ -1,61 +1,61 @@
 panel,group,method,mean_raw_bpb
 concentration,<25%,ZeTT sampler,1.1292
 concentration,<25%,Uniform,1.0695
-concentration,<25%,Pool-RL,1.0782
+concentration,<25%,Regret RL,1.0782
 concentration,<25%,Online-RL,1.0713
 concentration,25-50%,ZeTT sampler,1.1215
 concentration,25-50%,Uniform,1.0726
-concentration,25-50%,Pool-RL,1.0842
+concentration,25-50%,Regret RL,1.0842
 concentration,25-50%,Online-RL,1.0672
 concentration,50-90%,ZeTT sampler,1.1361
 concentration,50-90%,Uniform,1.1501
-concentration,50-90%,Pool-RL,1.1896
+concentration,50-90%,Regret RL,1.1896
 concentration,50-90%,Online-RL,1.0701
 concentration,>=90%,ZeTT sampler,1.1408
 concentration,>=90%,Uniform,1.2600
-concentration,>=90%,Pool-RL,1.3441
+concentration,>=90%,Regret RL,1.3441
 concentration,>=90%,Online-RL,1.0768
 splitting,regex,ZeTT sampler,1.0715
 splitting,regex,Uniform,1.0561
-splitting,regex,Pool-RL,1.0708
+splitting,regex,Regret RL,1.0708
 splitting,regex,Online-RL,1.0607
 splitting,no-regex,ZeTT sampler,1.1521
 splitting,no-regex,Uniform,1.1614
-splitting,no-regex,Pool-RL,1.2030
+splitting,no-regex,Regret RL,1.2030
 splitting,no-regex,Online-RL,1.0760
 splitting,line256,ZeTT sampler,1.1468
 splitting,line256,Uniform,1.1280
-splitting,line256,Pool-RL,1.1572
+splitting,line256,Regret RL,1.1572
 splitting,line256,Online-RL,1.0721
 vocabulary,32-43k,ZeTT sampler,1.1279
 vocabulary,32-43k,Uniform,1.1897
-vocabulary,32-43k,Pool-RL,1.2544
+vocabulary,32-43k,Regret RL,1.2544
 vocabulary,32-43k,Online-RL,1.0735
 vocabulary,44-55k,ZeTT sampler,1.1302
 vocabulary,44-55k,Uniform,1.1417
-vocabulary,44-55k,Pool-RL,1.1796
+vocabulary,44-55k,Regret RL,1.1796
 vocabulary,44-55k,Online-RL,1.0687
 vocabulary,56-67k,ZeTT sampler,1.1271
 vocabulary,56-67k,Uniform,1.1217
-vocabulary,56-67k,Pool-RL,1.1496
+vocabulary,56-67k,Regret RL,1.1496
 vocabulary,56-67k,Online-RL,1.0700
 vocabulary,68-79k,ZeTT sampler,1.1286
 vocabulary,68-79k,Uniform,1.0949
-vocabulary,68-79k,Pool-RL,1.1138
+vocabulary,68-79k,Regret RL,1.1138
 vocabulary,68-79k,Online-RL,1.0690
 vocabulary,80-91k,ZeTT sampler,1.1254
 vocabulary,80-91k,Uniform,1.0907
-vocabulary,80-91k,Pool-RL,1.1081
+vocabulary,80-91k,Regret RL,1.1081
 vocabulary,80-91k,Online-RL,1.0700
 vocabulary,92-103k,ZeTT sampler,1.1262
 vocabulary,92-103k,Uniform,1.0969
-vocabulary,92-103k,Pool-RL,1.1150
+vocabulary,92-103k,Regret RL,1.1150
 vocabulary,92-103k,Online-RL,1.0696
 vocabulary,104-115k,ZeTT sampler,1.1364
 vocabulary,104-115k,Uniform,1.1034
-vocabulary,104-115k,Pool-RL,1.1201
+vocabulary,104-115k,Regret RL,1.1201
 vocabulary,104-115k,Online-RL,1.0716
 vocabulary,116-128k,ZeTT sampler,1.1361
 vocabulary,116-128k,Uniform,1.0946
-vocabulary,116-128k,Pool-RL,1.1094
+vocabulary,116-128k,Regret RL,1.1094
 vocabulary,116-128k,Online-RL,1.0735

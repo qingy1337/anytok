@@ -19,7 +19,7 @@ The endpoint and trajectory figures verify their inputs before drawing them.
 - `fig_results_by_property.py`, `fig_online_vs_uniform.py`, and `fig_matched_tokenizers.py` read the pinned public dataset `cminst/anytok-eval-results` at revision `dc285d2037804a902a9404103ac36dc6e63a7aaa`.
 - `fig_pool_heldout.py` reads the same dataset at revision `b3b7d331bc7e17a42e5ba381de1164068512ab5b`.
 - `fig_curriculum.py` reads the completed Online-RL update table in `reports/online-tokenizer-regret-20k/`.
-- `fig_selector_collapse.py` reads the public Raw-BPB RL event log from `Dekiofsa/RLtokenizers`, plus the committed Raw-BPB ranking and Pool-RL continuation reports.
+- `fig_selector_collapse.py` reads the public Raw-BPB RL event log from `Dekiofsa/RLtokenizers`, checks the selection counts against the saved Raw-BPB RL policy, and reads the Regret RL continuation log.
 - `fig_regret_pilot.py` reads `modal_results/paired_pilot/analysis.json`, the exact 52-run specialist-tuning analysis produced by that pilot.
 - The three `fig_overview_*.py` files are method diagrams and need no experimental data.
 
