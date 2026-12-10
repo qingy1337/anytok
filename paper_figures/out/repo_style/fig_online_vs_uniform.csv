@@ -1,6 +1,6 @@
 group,count,mean_online_rl_minus_uniform_bpb,p10,p90,share_improved
 All 640,640,-0.0533,-0.1893,0.0104,0.5188
 Pool (340),340,0.0069,0.0001,0.0114,0.1000
-"New, initial generator (100)",100,-0.0330,-0.0648,-0.0041,0.9800
+Initial generator (100),100,-0.0330,-0.0648,-0.0041,0.9800
 Proposed in training (100),100,-0.1575,-0.1978,-0.0327,1.0000
-"New, final policy (100)",100,-0.1738,-0.1918,-0.1201,1.0000
+Final policy (100),100,-0.1738,-0.1918,-0.1201,1.0000

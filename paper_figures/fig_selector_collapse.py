@@ -76,12 +76,14 @@ def load():
 def main():
     S.apply_plain()
     curves = load()
-    fig, ax = plt.subplots(figsize=(S.COL, 2.35))
+    fig, ax = plt.subplots(figsize=(S.COL, 2.5))
+    # Leave a narrow row above the axes for the legend.
+    fig.get_layout_engine().set(w_pad=0.12, h_pad=0.04, rect=(0, 0.025, 1, 0.805))
 
     rng = np.random.default_rng(20261208)                      # what uniform picking gives: about 0.8%
     expected = np.mean([np.bincount(row, minlength=1000).max() for row in rng.integers(0, 1000, size=(2000, WINDOW))]) / WINDOW
     uniform = S.METHODS['uniform']
-    ax.axhline(100 * expected, color=uniform['color'], ls='--', lw=1.1, label='Uniform (expected)')
+    ax.axhline(100 * expected, color=uniform['color'], ls='--', lw=1.1, label=S.NAME['uniform'])
     for key in ('raw_bpb', 'gap'):
         steps, share, _ = curves[key]
         ax.plot(steps, 100 * share, color=S.METHODS[key]['color'], lw=1.2, label=S.NAME[key])
@@ -90,11 +92,11 @@ def main():
     ax.set_yticks([0, 25, 50, 75, 100], ['0%', '25%', '50%', '75%', '100%'])
     S.k_ticks(ax, [0, 5000, 10000, 15000, 20000])
     ax.yaxis.grid(True)
-    ax.set_xlabel('Training step')
-    ax.set_ylabel('Share of the last 500 picks')
-    ax.set_title('Most-picked tokenizer', loc='left')
-    fig.legend(loc='outside upper center', ncol=3, fontsize=7.5, columnspacing=1.05,
-               handletextpad=0.4, borderaxespad=0.1)
+    ax.tick_params(labelsize=7, length=2)
+    ax.set_xlabel('Training step', fontsize=7.5, labelpad=5)
+    ax.set_ylabel('Most-picked share (last 500)', fontsize=7.5, labelpad=6)
+    fig.legend(loc='outside upper center', bbox_to_anchor=(0.5, 0.96), ncol=3, fontsize=6.8, columnspacing=1.5,
+               handlelength=1.5, handletextpad=0.45, borderaxespad=0.7)
     S.table('fig_selector_collapse', ['step', 'method', 'top_share_of_last_500_picks'],
             [(int(step), S.NAME[key], f'{share:.3f}') for key in ('raw_bpb', 'gap') for step, share in zip(*curves[key][:2])]
             + [('all', 'Uniform (expected, 2,000 simulated windows)', f'{expected:.5f}')])
